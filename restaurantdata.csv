@@ -1,0 +1,101 @@
+﻿ID,Source,Meal Type,Time ,Food,Cuisine,Spending,Company,Service speed,Date
+1,Restaurant,Lunch,14:00,Lebanon Grill,Lebanese,£8.99,Friend,Fast,05/10/2026
+2,Restaurant,Lunch,16:00,Nadris,Korean,£7.70,Sister,Slow,08/10/2026
+3,Restaurant,Dinner,18:00,Nandos,Portuguese-South African,£16.25,Friend,Slow,15/10/2026
+4,Take-away,Lunch,16:00,Bunsik,Korean,£4.50,Friend,Slow,17/10/2026
+5,Home,Breakfast,10:00,Waffles,Belgian,£0.00,Alone,N/A,18/10/2026
+6,Home,Lunch,14:00,Mantu,Afghan,£0.00,Alone,N/A,18/10/2026
+7,Home,Lunch,14:00,Bean Curry,Afghan,£0.00,Family,N/A,19/10/2026
+8,Café,Dessert,17:00,Kaspas,British,£12.95,Friend,Average,19/10/2026
+9,Home,Breakfast,09:00,Shakshuka,Middle Eastern,£0.00,Family,N/A,20/10/2026
+10,Home,Lunch,15:00,Chapli Kebab,Afghan,£0.00,Family,N/A,20/10/2026
+11,Café,Breakfast,10:00,Café Nero,Italian,£4.90,Friend,Average,21/10/2026
+12,Home,Dinner,19:00,Bolani,Afghan,£0.00,Family,N/A,21/10/2026
+13,Home,Breakfast,06:00,Avocado smoothie,N/A,£0.00,Alone,N/A,22/10/2026
+14,Home,Lunch,15:00,Aush,Afghan,£0.00,Family,N/A,22/10/2026
+15,Home,Lunch,15:00,Biryani,Indian,£0.00,Family,N/A,23/10/2026
+16,Home,Dinner,20:00,Biryani,Indian,£0.00,Alone,N/A,23/10/2026
+17,Take-away,Lunch,16:00,Popeyes,Louisiana Creole,£7.80,Alone,Fast,24/10/2026
+18,Home,Lunch,15:00,Egg fried rice,Chinese,£0.00,Alone,N/A,25/10/2026
+19,Home,Dinner,20:00,Lasagne,Italian,£0.00,Family,N/A,25/10/2026
+20,Home,Breakfast,06:00,Shakshuka,Middle Eastern,£0.00,Alone,N/A,26/10/2026
+21,Take-away,Lunch,15:00,Subway,American,£8.00,Friend,Fast,26/10/2026
+22,Take-away,Snack,16:00,Sainsburys,British,£4.50,Friend,Slow,26/10/2026
+23,Café,Breakfast,08:00,Black Sheep,British,£9.00,Friend,Slow,27/10/2026
+24,Restaurant,Lunch,16:00,Lebanon Grill,Lebanese,£8.99,Friend,Average,27/10/2026
+25,Take-away,Lunch,17:00,Burger King,American,£8.90,Alone,Slow,28/10/2026
+26,Restaurant,Lunch,14:00,Banana Tree,Thai,£11.00,Friend,Slow,29/10/2026
+27,Take-away,Snack,16:00,Co-op,British,£2.50,Alone,Fast,29/10/2026
+28,Home,Lunch,15:00,Tuna Pasta,Italian,£0.00,Alone,N/A,30/10/2026
+29,Restaurant,Lunch,15:00,Bella Capri,Italian,£25.00,Friend,Average,31/10/2026
+30,Take-away,Snack,11:00,M&S,British,£6.40,Alone,Fast,01/11/2026
+31,Take-away,Lunch,15:00,Subway,American,£10.00,Friend,Fast,01/11/2026
+32,Take-away,Lunch,15:00,KFC,American,£8.00,Friend,Fast,02/11/2026
+33,Home,Dinner,19:00,Chicken Soup,Chinese,£0.00,Family,N/A,02/11/2026
+34,Restaurant,Lunch,15:00,Rosa's Thai,Thai,£13.00,Friend,Slow,03/11/2026
+35,Home,Dinner,20:00,Biryani,Indian,£0.00,Family,N/A,03/11/2026
+36,Café,Snack,13:00,Black sheep coffee,British,£6.79,Friend,Fast,04/11/2026
+37,Home,Lunch,16:00,Biryani,Indian,£0.00,Family,N/A,04/11/2026
+38,Restaurant,Dinner,20:00,Saffron Soho,Indian,£23.00,Family,Slow,04/11/2026
+39,Home,Breakfast,06:00,Coffee,Turkish,£0.00,Alone,N/A,05/11/2026
+40,Home,Dinner,19:00,Chow mein,Chinese,£0.00,Family,N/A,05/11/2026
+41,Take-away,Lunch,13:00,Dawat,Indian,£12.00,Friend,Average,06/11/2026
+42,Café,Dessert,15:00,Kaspas,British,£6.75,Friend,Slow,06/11/2026
+43,Restaurant,Dinner,19:00,Pepes,Portugese,£11.49,Friend,Slow,07/11/2026
+44,Café,Breakfast,11:00,Tomtom coffee,British,£22.35,Friend,Slow,08/11/2026
+45,Take-away,Lunch,15:00,Pizza Gogo,American,£10.99,Family,Average,08/11/2026
+46,Café,Breakfast,07:00,Café Nero,Italian,£7.00,Friend,Slow,09/11/2026
+47,Take-away,Lunch,17:00,Chopsticks,Chinese,£14.00,Friend,Fast,09/11/2026
+48,Take-away,Snack,18:00,Co-op,British,£5.00,Alone,Fast,09/11/2026
+49,Café,Breakfast,06:00,GAIL's,British,£9.00,Alone,Slow,10/11/2026
+50,Take-away,Snack,14:00,Sainsburys,British,£7.00,Friend,Slow,10/11/2026
+51,Home,Dinner,19:00,Aush,Afghan,£0.00,Alone,N/A,10/11/2026
+52,Restaurant,Dinner,20:00,Watan,Afghan,£26.00,Friend,Slow,11/11/2026
+53,Take-away,Snack,16:00,Bens Cookies,British,£2.50,Friend,Fast,12/11/2026
+54,Home,Dinner,19:00,Dumplings,Chinese,£0.00,Family,N/A,12/11/2026
+55,Restaurant,Dinner,19:00,Honest  Greens,Mediterranean,£18.00,Friend,Slow,13/11/2026
+56,Take-away,Snack,20:00,Tesco,British,£5.00,Friend,Fast,13/11/2026
+57,Café,Snack,09:00,Black sheep,British,£3.38,Friend,Average,14/11/2026
+58,Restaurant,Dinner,19:00,Rosa's Thai,Thai,£14.95,Friend,Average,14/11/2026
+59,Home,Breakfast,06:00,Shakshuka,Middle Eastern,£0.00,Alone,N/A,15/11/2026
+60,Take-away,Snack,13:00,Co-op,British,£6.00,Alone,Slow,15/11/2026
+61,Home,Dinner,18:00,Grilled kebab,Middle Eastern,£0.00,Alone,N/A,15/11/2026
+62,Take-away,Snack,13:00,Co-Op,British,£2.00,Alone,Fast,16/11/2026
+63,Take-away,Lunch,16:00,KFC,American,£5.38,Alone,Fast,16/11/2026
+64,Restaurant,Snack,16:00,Subway,American,£0.99,Alone,Fast,16/11/2026
+65,Home,Breakfast,06:00,Shakshuka,Middle Eastern,£0.00,Family,N/A,17/11/2026
+66,Take-away,Lunch,14:00,Subway,American,£6.69,Friend,Fast,17/11/2026
+67,Home,Breakfast,06:00,Coffee,Turkish,£0.00,Family,N/A,18/11/2026
+68,Take-away,Snack,11:00,Co-op,British,£4.00,Alone,Average,18/11/2026
+69,Take-away,Lunch,15:00,KFC,American,£13.00,Friend,Fast,18/11/2026
+70,Home,Snack,17:00,Tteokbokki,Korean,£8.00,Friend,Slow,18/11/2026
+71,Home,Breakfast,06:00,Coffee,Turkish,£0.00,Alone,N/A,19/11/2026
+72,Take-away,Snack,10:00,Co-Op,British,£2.70,Alone,Fast,19/11/2026
+73,Café,Breakfast,07:00,GAIL's,British,£13.00,Friend,Slow,20/11/2026
+74,Restaurant,Lunch,15:00,Banana Tree,Thai,£17.00,Friend,Average,20/11/2026
+75,Home,Breakfast,06:00,Coffee,Turkish,£0.00,Alone,N/A,21/11/2026
+76,Café,Snack,12:00,Black sheep,British,£2.00,Family,Average,21/11/2026
+77,Take-away,Snack,14:00,Subway`,American,£0.99,Family,Fast,21/11/2026
+78,Take-away,Lunch,17:00,KFC,American,£13.00,Family,Fast,21/11/2026
+79,Café,Breakfast,07:00,Black sheep,British,£7.00,Alone,Slow,22/11/2026
+80,Restaurant,Dinner,18:00,Alaturka,Turkish,£30.00,Friend,Average,22/11/2026
+81,Café,Lunch,16:00,Joe & the Juice,Danish,£15.40,Family,Slow,23/11/2026
+82,Take-away,Snack,18:00,Sainsburys,British,£5.00,Family,Average,23/11/2026
+83,Restaurant,Dinner,19:00,Slim Chickens,American,£12.00,Friend,Slow,24/11/2026
+84,Home,Breakfast,06:00,Coffee,Turkish,£0.00,Alone,N/A,25/11/2026
+85,Home,Lunch,18:00,Biryani,Indian,£0.00,Family,N/A,25/11/2026
+86,Home,Dinner,18:00,Kebab,Middle Eastern,£0.00,Family,N/A,26/11/2026
+87,Restaurant,Dinner,20:00,Hotto Potto,Chinese,£17.77,Friend,Slow,27/11/2026
+88,Café,Dessert,21:00,Puffy,French,£7.90,Friend,Fast,27/11/2026
+89,Take-away,Snack,14:00,M&S,British,£12.00,Friend,Fast,27/11/2026
+90,Take-away,Snack,14:00,Oseyo,Korean,£6.09,Alone,Fast,28/11/2026
+91,Take-away,Snack,15:00,T4,Taiwanese,£4.95,Alone,Slow,29/11/2026
+92,Café,Dessert,18:00,Yochi,Australian,£7.15,Alone,Fast,29/11/2026
+93,Take-away,Snack,12:00,Tesco,British,£3.10,Alone,Fast,30/11/2026
+94,Restaurant,Dinner,18:00,Dannys Fish ,British,£10.00,Friend,Slow,30/11/2026
+95,Home,Dinner,19:00,Butter chicken,Indian,£0.00,Family,N/A,30/11/2026
+96,Home,Breakfast,09:00,Shakshuka,Middle Eastern,£0.00,Family,N/A,30/11/2026
+97,Home,Lunch,14:00,Chicken Soup,Chinese,£0.00,Alone,N/A,30/11/2026
+98,Home,Dinner,19:00,Biryani,Indian,£0.00,Family,N/A,01/12/2026
+99,Home,Breakfast,09:00,Cereal,American,£0.00,Alone,N/A,02/12/2026
+100,Home,Lunch,14:00,Sticky rice,Afghan,£0.00,Family,N/A,02/12/2026
